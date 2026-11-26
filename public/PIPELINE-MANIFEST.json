@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "kind": "pipeline-binary-package",
+  "immutable": true,
+  "variantId": "default",
+  "canonicalId": "urara-default",
+  "studentId": "urara",
+  "runId": "run-000000000316",
+  "runInfo": {
+    "alias": "create-prepare-and-acceptance",
+    "stages": [
+      "resolve-identity",
+      "create-repository",
+      "initialize-template",
+      "acquire-resources",
+      "prepare-assets",
+      "validate-structure",
+      "generate-description",
+      "build",
+      "static-test",
+      "browser",
+      "preview",
+      "visual-metadata",
+      "wallpaper-engine",
+      "package-check",
+      "gate-publish",
+      "official-editor-pre-submit",
+      "official-editor-ui-pre-submit",
+      "official-editor-submit",
+      "tag-workshop",
+      "publish-repository",
+      "push-github",
+      "add-to-collection",
+      "release-finalize"
+    ]
+  },
+  "versionTag": "v1.0.0",
+  "projectId": "wallpaper-urara",
+  "package": {
+    "name": "urara-wallpaper",
+    "version": "1.0.0"
+  },
+  "files": [
+    {
+      "path": "assets/index-BvTBYmvN.js",
+      "sha256": "6263e0bac285cee9bcde74e8b77829255cd5e9f735c73c5bd4ac96660cff78ed",
+      "size": 152680
+    },
+    {
+      "path": "assets/index-Dvrd4XH3.css",
+      "sha256": "7edd305a4bec7d64c5dd9193116f29e99151cbc63cf52bd0f2ecf1be9e02bcf6",
+      "size": 11894
+    },
+    {
+      "path": "assets/urara/audio/ja/ch0340_memoriallobby_1_1.ogg",
+      "sha256": "e5fee3fa25a8907d1d759507bdbc2be46073fd953d9f646c50f62c19a46910b7",
+      "size": 41418
+    },
+    {
+      "path": "assets/urara/audio/ja/ch0340_memoriallobby_1_2.ogg",
+      "sha256": "8ef59043a2a7dac318ffb614a6254623ef8989c39611d66b24d235ceb813fd2b",
+      "size": 50904
+    },
+    {
+      "path": "assets/urara/audio/ja/ch0340_memoriallobby_2_1.ogg",
+      "sha256": "2a4281cb62a28eee04b1da216345d504ecb69645cd360ed6d952990eef669f53",
+      "size": 70568
+    },
+    {
+      "path": "assets/urara/audio/ja/ch0340_memoriallobby_2_2.ogg",
+      "sha256": "5fc42230af9b0d51285e9f7358fbeb2cb59ca38071154a486121dbbb21f1864e",
+      "size": 43361
+    },
+    {
+      "path": "assets/urara/audio/ja/ch0340_memoriallobby_3.ogg",
+      "sha256": "964b6e96eeafd1bba28488814da7102a18f99bef2195e8ec5a428ca01d670d12",
+      "size": 40061
+    },
+    {
+      "path": "assets/urara/audio/ja/ch0340_memoriallobby_4_1.ogg",
+      "sha256": "486c2b758ac4268161df77e04396e02dc7d6ed7695fe4ff6e33ecfd419fe06a2",
+      "size": 34980
+    },
+    {
+      "path": "assets/urara/audio/ja/ch0340_memoriallobby_4_2.ogg",
+      "sha256": "6ebefbcb79c88d5942332e5449c68f8bbb27d47581ba91e9d5c1d4ec97ef51fa",
+      "size": 24669
+    },
+    {
+      "path": "assets/urara/audio/ja/ch0340_memoriallobby_4_3.ogg",
+      "sha256": "00f95b3cc4848c6cc3263d371ad29986578029309c90e88852e8326e87c27c6f",
+      "size": 27175
+    },
+    {
+      "path": "assets/urara/audio/ja/ch0340_memoriallobby_5_1.ogg",
+      "sha256": "a3c9e9ef639bed78bdf9b769982a89f20005f250ba4ab2f2febdfef9c259ca0f",
+      "size": 24180
+    },
+    {
+      "path": "assets/urara/audio/ja/ch0340_memoriallobby_5_2.ogg",
+      "sha256": "ab87379dc16ac0fbba2ec7ee52d358411112911684fbbc6947d8b9fff457ec23",
+      "size": 32384
+    },
+    {
+      "path": "assets/urara/audio/ja/ch0340_memoriallobby_6.ogg",
+      "sha256": "a26991d51aaada04fd245bc7575b84dbbe6391d151a5bc5ccdfd3d4dff978cfb",
+      "size": 31035
+    },
+    {
+      "path": "assets/urara/bgm/my-character-bgm.flac",
+      "sha256": "7ca431c9005654fc6592b91297129f9a0f999fb07c98e78f7848c1074de9c266",
+      "size": 1163385
+    },
+    {
+      "path": "assets/urara/model-4k/CH0340_home_2.png",
+      "sha256": "b59759fed3d8374f448f18bf9165ee87a1d6ac4f76d919130b02763fe0b19864",
+      "size": 10617320
+    },
+    {
+      "path": "assets/urara/model-4k/CH0340_home_3.png",
+      "sha256": "4be08537eab59b9c5d3f9cf16781132e5f18e7e74895c54b6a0e9df7396bf547",
+      "size": 3804587
+    },
+    {
+      "path": "assets/urara/model-4k/CH0340_home_4.png",
+      "sha256": "6958fbacba3addec7c5d5a27d0220a03718491b64e32f261e1588300720814cf",
+      "size": 6539474
+    },
+    {
+      "path": "assets/urara/model-4k/CH0340_home.png",
+      "sha256": "08e3b6bde6024b29df402eb5270c376baf4044590724ccdbcf9ded1a85a62120",
+      "size": 13346660
+    },
+    {
+      "path": "assets/urara/model-4k/my-character.atlas",
+      "sha256": "08f3ca2faf1f3e308cfa124c823df0ae8b0e01cf0c30f239ef9949080bb8861b",
+      "size": 23148
+    },
+    {
+      "path": "assets/urara/model-8k/CH0340_home_2.png",
+      "sha256": "3a1a1ac31ef4818bdddda8f357236df57f90e250f88b14b3071e9d01738d0b51",
+      "size": 29696821
+    },
+    {
+      "path": "assets/urara/model-8k/CH0340_home_3.png",
+      "sha256": "895865e6fdcee1a065612073e004f74d6df8fda5c03a398997ce4bd99a3c6dcb",
+      "size": 10821689
+    },
+    {
+      "path": "assets/urara/model-8k/CH0340_home_4.png",
+      "sha256": "f23587c180259d6e9489f94ceb6bf5342388017e2680bab7f27f9a590b4bfbcc",
+      "size": 20578160
+    },
+    {
+      "path": "assets/urara/model-8k/CH0340_home.png",
+      "sha256": "16dbb2ada005c28210ca277c064dd46c672ba744fce0eac830f70318ec0b6cb4",
+      "size": 39754165
+    },
+    {
+      "path": "assets/urara/model-8k/my-character.atlas",
+      "sha256": "9772179f568c3303a9fb6abe691eda1569059555fe5f8d3a763482cfdf75fa39",
+      "size": 23687
+    },
+    {
+      "path": "assets/urara/model/CH0340_home_2.png",
+      "sha256": "ff77e7fd6a1a954ea9039a3e6b969ade5211ac80ae03799b93f1a6b2b9c35754",
+      "size": 2597878
+    },
+    {
+      "path": "assets/urara/model/CH0340_home_3.png",
+      "sha256": "284229e7d99620b87901e24c1fcdf19dd6c041d20810a597c751b610c118e07f",
+      "size": 947492
+    },
+    {
+      "path": "assets/urara/model/CH0340_home_4.png",
+      "sha256": "b3fadda6693d74687fcfd56122f874980d533b78951d0980e1b8468273115ac8",
+      "size": 1612324
+    },
+    {
+      "path": "assets/urara/model/CH0340_home.png",
+      "sha256": "3c0f5d12515ba6390d6b805ea95701cd61f4d295f110cf155cd2e9871766d65c",
+      "size": 2566335
+    },
+    {
+      "path": "assets/urara/model/my-character.atlas",
+      "sha256": "90ed825db5d32d094d4218cdd546ff94b21a4902afd1dec52a1847e72d51678d",
+      "size": 19590
+    },
+    {
+      "path": "assets/urara/model/my-character.skel",
+      "sha256": "8eaf5050cfd34701ceb68bc03acb5f0b54b5943a64e1e9f4ef8b180628f93af0",
+      "size": 1249305
+    },
+    {
+      "path": "index.html",
+      "sha256": "54a1e4e7dd23a2421c90034f77f28a61235909362f5f75ff29e8caa7227d13a8",
+      "size": 581
+    },
+    {
+      "path": "logging-bootstrap.js",
+      "sha256": "241c98017502d02e3f2dfc874d3bd57a7899d4da6a45c21090bef3953cc98eef",
+      "size": 7693
+    },
+    {
+      "path": "OFFLINE-README.txt",
+      "sha256": "2f2a11ff41dc57919de4af9d57f1ad76ffc5bb939a2a36c949fe2ef770c4356d",
+      "size": 1176
+    },
+    {
+      "path": "preview.gif",
+      "sha256": "a0ca67526a96862cd504bc77aceed9ab3a036ab5cce69e51acb87807666cc6e7",
+      "size": 727054
+    },
+    {
+      "path": "project.json",
+      "sha256": "b207402c6eb071f0e365dbf83bf98b92ecd93c9018c0e15636a75dc88babab44",
+      "size": 16414
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.txt",
+      "sha256": "aa6382fc728b8ecdf735dc4c5945267e69e3d404320ba873eb7ed58c6d035db1",
+      "size": 1507
+    },
+    {
+      "path": "vendor/spine-webgl-4.2.js",
+      "sha256": "faccf252486de234c69a045aa6024b6688ded578eff09103607adfaedd7752b6",
+      "size": 554544
+    }
+  ],
+  "contentDigest": "c9a4ee8557df161ef2880f12fc557ddb1114c16f5cc4a7da4401588fd94cd0b3",
+  "manifestDigest": "610ee76f8f54f7c52dbda76f4515adc6b5e802e7937180675fdeb3fef4e219f9"
+}
